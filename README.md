@@ -2,7 +2,7 @@
 **Disciplina:** Fundamentos de Inteligência Artificial (FIA)  
 **Professor:** Edjard Mota
 
-**Link para colab:** 
+**Link para colab:** https://colab.research.google.com/drive/1Csos-SRBjNyridRCSpL-6Pl2Fl5e5PJo?usp=sharing
 
 ## 👥 Equipe
 • Airton  Nascimento da Silveira Filho  
