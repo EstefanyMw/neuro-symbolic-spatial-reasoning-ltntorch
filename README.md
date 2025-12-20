@@ -141,8 +141,16 @@ A satisfatibilidade média observada foi de **0.5406**, com desvio padrão de **
 média foi de **0.72**, demonstrando desempenho geral consistente.
 
 As métricas de precisão e recall apresentaram valores baixos e alta variância. Esse comportamento ocorre devido à baixa frequência de exemplos positivos nas cenas geradas,
-o que afeta diretamente consultas existenciais. Ainda assim, o modelo demonstrou capacidade de identificar corretamente os casos em que a relação está presente, como
+o que afeta diretamente consultas existenciais. Ainda assim, o modelo demonstrou capacidade de identificar alguns casos em que a relação está presente, como
 evidenciado pelos valores máximos de F1-score obtidos em algumas execuções.
+
+| Execução | SatAgg | Acurácia | Precisão | Recall | F1-Score |
+|--------|--------|----------|----------|--------|----------|
+| 1 | 0.5717 | 0.7200 | 0.4000 | 0.3333 | 0.3636 |
+| 2 | 0.4355 | 0.7600 | 0.0000 | 0.0000 | 0.0000 |
+| 3 | 0.4733 | 0.8000 | 0.0000 | 0.0000 | 0.0000 |
+| 4 | 0.5424 | 0.6400 | 1.0000 | 0.1000 | 0.1818 |
+| 5 | 0.6800 | 0.6800 | 1.0000 | 0.3846 | 0.5556 |
 
 ### 4.2 Resultados para Consultas Existenciais (*InBetween*)
 
@@ -152,6 +160,14 @@ indicando que o modelo corretamente rejeitou a maioria das consultas onde a rela
 A ausência de valores positivos para precisão, recall e F1-score decorre da inexistência de exemplos positivos nos conjuntos de teste. Esse resultado é esperado em consultas
 altamente específicas aplicadas a dados gerados aleatoriamente e não indica falha do modelo.
 
+| Execução | SatAgg | Acurácia | Precisão | Recall | F1-Score |
+|--------|--------|----------|----------|--------|----------|
+| 1 | 0.2748 | 1.0000 | 0.0000 | 0.0000 | 0.0000 |
+| 2 | 0.2659 | 1.0000 | 0.0000 | 0.0000 | 0.0000 |
+| 3 | 0.3462 | 1.0000 | 0.0000 | 0.0000 | 0.0000 |
+| 4 | 0.2501 | 0.9333 | 0.0000 | 0.0000 | 0.0000 |
+| 5 | 0.2994 | 1.0000 | 0.0000 | 0.0000 | 0.0000 |
+
 ### 4.3 Resultados para Restrições Universais
 
 As restrições universais avaliadas apresentaram comportamento consistente ao longo das cinco execuções. A satisfatibilidade média foi de **0.9631**, com baixo desvio padrão,
@@ -159,6 +175,14 @@ indicando que as fórmulas foram amplamente respeitadas independentemente do dat
 
 A acurácia média foi de **0.936**, com F1-score médio de **0.9661**. O recall igual a **1.0** em todas as execuções evidencia que o modelo conseguiu satisfazer completamente as condições impostas pelas 
 fórmulas universais, reforçando a eficácia da abordagem neuro-simbólica para a imposição de restrições globais.
+
+| Execução | SatAgg (∀) | Acurácia | Precisão | Recall | F1-Score |
+|--------|------------|----------|----------|--------|----------|
+| 1 | 0.9664 | 1.0000 | 1.0000 | 1.0000 | 1.0000 |
+| 2 | 0.9547 | 0.9200 | 0.9200 | 1.0000 | 0.9583 |
+| 3 | 0.9732 | 1.0000 | 1.0000 | 1.0000 | 1.0000 |
+| 4 | 0.9549 | 0.8800 | 0.8800 | 1.0000 | 0.9362 |
+| 5 | 0.9663 | 0.8800 | 0.8800 | 1.0000 | 0.9362 |
 
 
 ## 5. Explicação do Raciocínio Lógico
