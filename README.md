@@ -161,7 +161,7 @@ A acurácia média foi de **0.936**, com F1-score médio de **0.9661**. O recall
 fórmulas universais, reforçando a eficácia da abordagem neuro-simbólica para a imposição de restrições globais.
 
 
-## 5. Explicação do Raciocínio Lógico (Ponto Extra)
+## 5. Explicação do Raciocínio Lógico
 
 Além da avaliação quantitativa, o modelo permite analisar explicitamente o raciocínio utilizado para responder cada consulta lógica. Esse raciocínio é construído de forma
 composicional a partir dos predicados neurais e dos conectivos lógicos fuzzy definidos na Logic Tensor Network.
