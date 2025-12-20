@@ -39,7 +39,7 @@ A abordagem Neuro-Simbólica (NeSy) permite que conhecimento prévio seja incorp
 
 Na arquitetura NeSy, há uma camada simbólica, onde são definidas as fórmulas de Lógica de Primeira Ordem e os axiomas que descrevem o domínio do problema. Essa camada simbólica é então traduzida para uma representação tensorial diferenciável, compatível com redes neurais. Durante o treinamento, o processo de backpropagation ajusta os parâmetros dos modelos neurais de modo a maximizar o grau de satisfação das fórmulas lógicas, estabelecendo um ciclo de aprendizado orientado por conhecimento estruturado e restrições semânticas.  
 
-## Logic Tensor Networks (LTN)  
+### Logic Tensor Networks (LTN)  
 O **Logic Tensor Networks** é um framework neuro-simbólico que integra lógica de primeira ordem com aprendizado profundo, permitindo que redes neurais aprendam respeitando restrições lógicas.  
 
 Uma LTN é composta pelos seguintes **elementos principais**:   
@@ -171,7 +171,7 @@ composicional a partir dos predicados neurais e dos conectivos lógicos fuzzy de
 Considere uma consulta do tipo:  
 “Existe algum objeto que está à esquerda de outro objeto?”
 
-Para responder a essa pergunta, o sistema avalia o predicado *leftOf(x, y)* para todos os pares de objetos da cena. Cada avaliação retorna um valor contínuo em [0,1],representando o grau em que a relação espacial é satisfeita.
+Para responder a essa pergunta, o sistema avalia o predicado *leftOf(x, y)* para todos os pares de objetos da cena. Cada avaliação retorna um valor contínuo em [0,1], representando o grau em que a relação espacial é satisfeita.
 
 Em seguida, o quantificador existencial (∃) agrega esses valores utilizando um operador fuzzy, retornando o maior grau de satisfação observado. Dessa forma, a consulta é
 considerada satisfeita se existir ao menos um par de objetos que apresente evidência suficiente da relação espacial definida.
